@@ -1,5 +1,7 @@
 # UK software contract dates
 
+[Try the interactive calendar](https://topaz-fjord-hr4c.here.now/) with one contract per month from January to September 2027. Filter by buyer or supplier, check extension options and export the results as CSV or calendar events. The December edition covers 279 contracts. The proposed one-off price is £149 for one organisation. [Ask about the offline edition](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20December%20edition%20GBP149).
+
 Check when a signed public-sector software contract reaches its base term and whether the buyer can extend it. Import the four dates into a calendar or check the original notices below.
 
 [Download CSV](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.csv) · [Download calendar](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.ics) · [Check for later notices](review.ps1)
