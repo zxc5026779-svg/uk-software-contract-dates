@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Software Contract Dates//UK Public Contracts//EN
+BEGIN:VEVENT
+UID:030365-2026-1@uk-software-contract-dates
+DTSTAMP:20261219T062000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Base end - Bank of England - MRI facilities and purchase orders
+TRANSP:TRANSPARENT
+URL:https://www.find-tender.service.gov.uk/Notice/030365-2026
+DESCRIPTION:Check for newer notices under other IDs.\nhttps://www.find-t
+ ender.service.gov.uk/Notice/030365-2026\nContains public sector informat
+ ion licensed under the Open Government Licence v3.0. https://www.nationa
+ larchives.gov.uk/doc/open-government-licence/version/3/
+END:VEVENT
+BEGIN:VEVENT
+UID:030335-2026-1@uk-software-contract-dates
+DTSTAMP:20261219T062000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Base end - Newcastle City Council - SAP support
+TRANSP:TRANSPARENT
+URL:https://www.find-tender.service.gov.uk/Notice/030335-2026
+DESCRIPTION:Check for newer notices under other IDs.\nhttps://www.find-t
+ ender.service.gov.uk/Notice/030335-2026\nContains public sector informat
+ ion licensed under the Open Government Licence v3.0. https://www.nationa
+ larchives.gov.uk/doc/open-government-licence/version/3/
+END:VEVENT
+BEGIN:VEVENT
+UID:030236-2026-1@uk-software-contract-dates
+DTSTAMP:20261219T062000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Base end - UKHSA - Birmingham LIMS support
+TRANSP:TRANSPARENT
+URL:https://www.find-tender.service.gov.uk/Notice/030236-2026
+DESCRIPTION:Check for newer notices under other IDs.\nhttps://www.find-t
+ ender.service.gov.uk/Notice/030236-2026\nContains public sector informat
+ ion licensed under the Open Government Licence v3.0. https://www.nationa
+ larchives.gov.uk/doc/open-government-licence/version/3/
+END:VEVENT
+BEGIN:VEVENT
+UID:120384-2026-1@uk-software-contract-dates
+DTSTAMP:20261219T062000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Base end - Bradford - QRoutes (extension possible)
+TRANSP:TRANSPARENT
+URL:https://www.find-tender.service.gov.uk/Notice/120384-2026
+DESCRIPTION:Option to 2028-12-31. Exercise unconfirmed.\nhttps://www.fin
+ d-tender.service.gov.uk/Notice/120384-2026\nContains public sector infor
+ mation licensed under the Open Government Licence v3.0. https://www.nati
+ onalarchives.gov.uk/doc/open-government-licence/version/3/
+END:VEVENT
+END:VCALENDAR

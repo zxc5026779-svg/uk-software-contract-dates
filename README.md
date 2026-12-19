@@ -1,0 +1,43 @@
+# UK software contract dates
+
+Check when a signed public-sector software contract reaches its base term and whether the buyer can extend it. Import the four dates into a calendar or check the original notices below.
+
+[Download CSV](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.csv) · [Download calendar](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.ics) · [Check for later notices](review.ps1)
+
+## Four contracts checked on 19 December 2026
+
+| Base term ends | Buyer and software | Supplier | Award value ex VAT | Latest possible end shown |
+|---|---|---|---:|---|
+| 31 Dec 2026 | [Bank of England · facilities and purchase orders](https://www.find-tender.service.gov.uk/Notice/030365-2026) | MRI Software | £55,690 | Unspecified |
+| 31 Dec 2026 | [Newcastle City Council · SAP support](https://www.find-tender.service.gov.uk/Notice/030335-2026) | SAP (UK) | £85,922 | Unspecified |
+| 31 Mar 2027 | [UK Health Security Agency · Birmingham LIMS support](https://www.find-tender.service.gov.uk/Notice/030236-2026) | DH OPCO UK | £34,308.93 | Unspecified |
+| 31 Dec 2027 | [Bradford Council · school transport planning](https://www.find-tender.service.gov.uk/Notice/120384-2026) | QRoutes | £57,400 | 31 Dec 2028 |
+
+Bradford can extend the term by one year. The calendar marks only the original end date. Check whether the council exercises that option before treating 2027 as the final year.
+
+These are signed contracts. The amounts are published contract values. No open opportunities, annual budgets or decisions to change supplier can be inferred. A blank extension field means no maximum date was extracted.
+
+## Check the dates yourself
+
+Download this repository, open its folder in PowerShell 7.5 or later and run
+
+```powershell
+./review.ps1
+```
+
+This queries [Find a Tender](https://www.find-tender.service.gov.uk/Developer/Documentation) once per row. It lists any later notices under the same Open Contracting ID (OCID). On 19 December none of the four IDs had a later release. A new procurement can have a different ID. A later notice can concern another lot. Read the linked notice before changing a date.
+
+To extract your own candidates, run a short update window
+
+```powershell
+./sample.ps1 2026-04-01 10:00:00 15:59:59
+./review.ps1 ./2026-04-01-100000-155959.csv
+```
+
+The first command writes a CSV in the current folder. It filters notice titles by software keywords and keeps signed GBP contracts marked active in that release with a supplier and end date. Check for expired dates, duplicate releases, hardware bundles and personal details before sharing. Respect the service's rate limits. This is a small sample, with the first three rows drawn from the window above and Bradford from 18 December 2026.
+
+## Monthly updates
+
+We are testing demand for a monthly file of UK software contracts reaching their base end in the next six months, with changes since the last file and links to the evidence. Would a reviewed CSV and calendar save your team £49 per month? [Send feedback on the proposed price](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20monthly%20file). No payment or commitment is requested.
+
+Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The proposed fee covers monitoring and review. The public records remain available under their original licence.
