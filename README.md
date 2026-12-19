@@ -2,6 +2,14 @@
 
 [Try the interactive calendar](https://topaz-fjord-hr4c.here.now/) with one contract per month from January to September 2027. Filter by buyer or supplier, check extension options and export the results as CSV or calendar events. The December edition covers 279 contracts. The proposed one-off price is £149 for one organisation. [Ask about the offline edition](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20December%20edition%20GBP149).
 
+## Which contracts need review this month?
+
+The [Excel workbook preview](excel-review-preview.png) shows the December snapshot. On 19 December 2026, a 90-day review window covers 45 contracts. A 30-day window covers 10. The values shown are published contract amounts across their full terms. They cannot predict future sales.
+
+The standalone workbook includes the 279 records as a filterable Excel table, a monthly summary and 16 comparisons with prior terms. Change the date, lead time or supplier to see which records to review. It covers the same contracts as the offline calendar. Choose the format your team uses.
+
+[Ask about the Excel workbook at US$79](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20contract%20review%20-%20Excel%20workbook%20USD79&body=Please%20send%20the%20licence%20and%20payment%20options%20for%20the%20Excel%20workbook.) This is an enquiry for the December edition. It does not place an order.
+
 ## When did the next Adobe licence supplier become visible?
 
 One buyer published the new contract details 18 days after expiry. Another published five days before. [Compare two Adobe renewals and a Microsoft example](https://topaz-fjord-hr4c.here.now/uk-software-licence-renewals.html) in a one-page brief with six original notices. The cases illustrate how to check supplier changes and timing. The Microsoft example includes the April record from the sample.
