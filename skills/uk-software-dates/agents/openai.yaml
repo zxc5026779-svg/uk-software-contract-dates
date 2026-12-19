@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK software contract dates"
+  short_description: "Find term dates and check signed UK software notices"
+  default_prompt: "Use $uk-software-dates to show the first quarter of 2027 with source links."

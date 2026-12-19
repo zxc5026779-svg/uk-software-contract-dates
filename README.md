@@ -2,11 +2,25 @@
 
 [Try the interactive calendar](https://topaz-fjord-hr4c.here.now/) with one contract per month from January to September 2027. Filter by buyer or supplier, check extension options and export the results as CSV or calendar events. The December edition covers 279 contracts. The proposed one-off price is £149 for one organisation. [Ask about the offline edition](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20December%20edition%20GBP149).
 
+## Search the nine sample contracts offline
+
+The [agent skill](skills/uk-software-dates/SKILL.md) includes a local query tool and the nine public records. From the repository root, try this with Node.js 18.3 or later. It needs no packages or API key.
+
+```sh
+node skills/uk-software-dates/scripts/query.cjs --supplier "Phoenix Software" --from 2027-04-01 --to 2027-06-30
+```
+
+The two matches are Royal Armouries Museum on 1 April and National Highways Limited on 10 June. The query returns the original notices and checks company names and numbers. Dates refer to the base term. The sample contains no previous-term comparisons.
+
+To add the sample to a compatible agent, use [the skills CLI](https://github.com/vercel-labs/skills) with `npx skills add zxc5026779-svg/uk-software-contract-dates --skill uk-software-dates`. The CLI downloads the skill. The query runs offline.
+
+## Four additional dates for calendar users
+
 Check when a signed public-sector software contract reaches its base term and whether the buyer can extend it. Import the four dates into a calendar or check the original notices below.
 
 [Download CSV](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.csv) · [Download calendar](https://raw.githubusercontent.com/zxc5026779-svg/uk-software-contract-dates/main/dates.ics) · [Check for later notices](review.ps1)
 
-## Four contracts checked on 19 December 2026
+### Four contracts checked on 19 December 2026
 
 | Base term ends | Buyer and software | Supplier | Award value ex VAT | Latest possible end shown |
 |---|---|---|---:|---|
