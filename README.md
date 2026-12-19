@@ -2,6 +2,10 @@
 
 [Try the interactive calendar](https://topaz-fjord-hr4c.here.now/) with one contract per month from January to September 2027. Filter by buyer or supplier, check extension options and export the results as CSV or calendar events. The December edition covers 279 contracts. The proposed one-off price is £149 for one organisation. [Ask about the offline edition](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20December%20edition%20GBP149).
 
+## When did the next Adobe licence supplier become visible?
+
+One buyer published the new contract details 18 days after expiry. Another published five days before. [Compare two Adobe renewals and a Microsoft example](https://topaz-fjord-hr4c.here.now/uk-software-licence-renewals.html) in a one-page brief with six original notices. The cases illustrate how to check supplier changes and timing. The Microsoft example includes the April record from the sample.
+
 ## Search the nine sample contracts offline
 
 The [agent skill](skills/uk-software-dates/SKILL.md) includes a local query tool and the nine public records. From the repository root, try this with Node.js 18.3 or later. It needs no packages or API key.
