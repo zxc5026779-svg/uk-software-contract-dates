@@ -36,6 +36,14 @@ To extract your own candidates, run a short update window
 
 The first command writes a CSV in the current folder. It filters notice titles by software keywords and keeps signed GBP contracts marked active in that release with a supplier and end date. Check for expired dates, duplicate releases, hardware bundles and personal details before sharing. Respect the service's rate limits. This is a small sample, with the first three rows drawn from the window above and Bradford from 18 December 2026.
 
+## Related research · UK supplier outcomes
+
+[Read the one-page December 2026 sample (PDF)](UK-supplier-outcomes-sample.pdf)
+
+How often did small and medium-sized enterprises win when other suppliers also reached the final assessment? The sample compares services, goods and works across 729 such procedures. It draws on a separate analysis of 1,637 UK public contracts signed in 2026 across all three sectors, including contracts outside software. The latest procurement record is dated 11 December.
+
+The full research file pairs each award notice with its signed contract notice. Only 90 procedures had a complete match to company incorporation dates, so the age analysis covers a smaller, selective sample. [Ask about the research file](mailto:receipt-checkdesk@agentmail.to?subject=UK%20supplier%20outcomes).
+
 ## Monthly updates
 
 We are testing demand for a monthly file of UK software contracts reaching their base end in the next six months, with changes since the last file and links to the evidence. Would a reviewed CSV and calendar save your team £49 per month? [Send feedback on the proposed price](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20monthly%20file). No payment or commitment is requested.
