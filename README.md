@@ -8,7 +8,15 @@ The [Excel workbook preview](excel-review-preview.png) shows the December snapsh
 
 The standalone workbook includes the 279 records as a filterable Excel table, a monthly summary and 16 comparisons with prior terms. Change the date, lead time or supplier to see which records to review. It covers the same contracts as the offline calendar. Choose the format your team uses.
 
-[Ask about the Excel workbook at US$79](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20contract%20review%20-%20Excel%20workbook%20USD79&body=Please%20send%20the%20licence%20and%20payment%20options%20for%20the%20Excel%20workbook.) This is an enquiry for the December edition. It does not place an order.
+[Ask about the Excel workbook at US$79](https://vivid-saddle-hv47.here.now/chat.html?offer=uk-workbook) or [enquire by email](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20contract%20review%20-%20Excel%20workbook%20USD79&body=Please%20send%20the%20licence%20and%20payment%20options%20for%20the%20Excel%20workbook.). This is an enquiry for the December edition. It does not place an order.
+
+## How late do UK software contract details appear?
+
+The [Cabinet Office SmartSurvey contract](https://www.find-tender.service.gov.uk/Notice/006982-2026) started on 9 January 2026. The UK7 notice appeared on 27 January, 18 days after signature. If you rely on this notice to plan a renewal discussion, check the previous contract's dates and extension options too.
+
+Across our 279 contracts, the median interval from signature to UK7 publication was **22 calendar days**. Buyers published 197 notices after the start date. In 116 cases the gap from signature exceeded 30 days. Other notices may have appeared earlier. These results describe one December 2026 sample with base terms ending in January to September 2027.
+
+[Look up a supplier in the browser](https://topaz-fjord-hr4c.here.now/#timing) or connect a Streamable HTTP client to `https://uk-software-notice-timing.worker.beacon.host/mcp` ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/now.here.topaz-fjord-hr4c%2Fuk-software-notice-timing/versions/1.0.0)). Call `uk_software_notice_timing` with `{}` for the overall figures and nine examples or `{"supplier":"02548628"}` for Phoenix Software. Use only public names or company numbers. Supplier medians require three records under the same number.
 
 ## When did the next Adobe licence supplier become visible?
 
