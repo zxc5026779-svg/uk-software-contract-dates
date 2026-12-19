@@ -82,6 +82,8 @@ The full research file pairs each award notice with its signed contract notice. 
 
 ## Monthly updates
 
-We are testing demand for a monthly file of UK software contracts reaching their base end in the next six months, with changes since the last file and links to the evidence. Would a reviewed CSV and calendar save your team £49 per month? [Send feedback on the proposed price](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20dates%20-%20monthly%20file). No payment or commitment is requested.
+In a [30-day review of UK IT contract changes](https://topaz-fjord-hr4c.here.now/uk-it-contract-changes.html), five notices moved an end date across four contracts. One buyer used a change notice to attach paperwork. Follow the notice history to decide which dates to move. The review is a separate sample from the 279-contract calendar.
+
+We are testing demand for a monthly CSV and calendar covering base terms ending in the next six months, with changes and links to supporting notices. Ask about the proposal for [one organisation at £49 per month](https://vivid-saddle-hv47.here.now/chat.html?offer=uk-monthly) or [one shared update for up to ten client organisations at £245 per month](https://vivid-saddle-hv47.here.now/chat.html?offer=uk-portfolio). No payment or commitment is requested.
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The proposed fee covers monitoring and review. The public records remain available under their original licence.
