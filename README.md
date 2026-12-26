@@ -8,7 +8,7 @@ The [Excel workbook preview](excel-review-preview.png) shows the December snapsh
 
 The standalone workbook includes the 279 records as a filterable Excel table, a monthly summary and 16 comparisons with prior terms. Change the date, lead time or supplier to see which records to review. It covers the same contracts as the offline calendar. Choose the format your team uses.
 
-[Ask about the Excel workbook at US$79](https://vivid-saddle-hv47.here.now/chat.html?offer=uk-workbook) or [enquire by email](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20contract%20review%20-%20Excel%20workbook%20USD79&body=Please%20send%20the%20licence%20and%20payment%20options%20for%20the%20Excel%20workbook.). This is an enquiry for the December edition. It does not place an order.
+[Buy the Excel workbook for US$79](https://zxc2015.pocketsflow.com/6b2f2dd7bb479b837e58da79?utm_source=uk_github) or [enquire by email](mailto:receipt-checkdesk@agentmail.to?subject=UK%20software%20contract%20review%20-%20Excel%20workbook%20USD79&body=Please%20send%20the%20licence%20and%20payment%20options%20for%20the%20Excel%20workbook.). One payment covers perpetual internal use of the December edition by one organisation.
 
 ## How late do UK software contract details appear?
 
